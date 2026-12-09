@@ -1,0 +1,15 @@
+TeamHub
+Copyright 2026 Behrang MontazerZohour, trading as Tarava Online
+
+Licensed under the Elastic License 2.0 (see LICENSE).
+
+Trademarks
+The TeamHub and Tarava names and logos, including the TeamHub logo and icon
+files in this repository, are not licensed under the Elastic License 2.0.
+Forks must use a different name and logo.
+
+Third-party software
+Dependencies are listed in pubspec.yaml, pubspec.lock and the Android Gradle
+files under android/; each dependency keeps its own licence. The bundled
+Vazirmatn font is licensed under the SIL Open Font License 1.1
+(see assets/fonts/OFL.txt).
