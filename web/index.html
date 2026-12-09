@@ -34,7 +34,7 @@
   <link rel="manifest" href="manifest.json">
   <style>
     html, body { background: #071A14; margin: 0; height: 100%; }
-    /* Brand splash until Flutter paints its first frame (removed in the script below). */
+    /* Brand splash until Flutter paints its first frame (removed by splash.js). */
     #splash {
       position: fixed; inset: 0; z-index: 10; display: flex; flex-direction: column;
       align-items: center; justify-content: center; gap: 28px;
@@ -63,14 +63,8 @@
     For more details:
     * https://docs.flutter.dev/platform-integration/web/initialization
   -->
-  <script>
-    window.addEventListener('flutter-first-frame', function () {
-      var el = document.getElementById('splash');
-      if (!el) return;
-      el.style.opacity = '0';
-      setTimeout(function () { el.remove(); }, 300);
-    });
-  </script>
+  <!-- External, not inline: a strict CSP (script-src 'self') blocks inline scripts. -->
+  <script src="splash.js"></script>
   <script src="flutter_bootstrap.js" async></script>
 </body>
 </html>
